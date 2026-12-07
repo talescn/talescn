@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Tales%20Noronha&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%7C%20Data%20Science%20%26%20AI&descAlignY=60&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Tales%20Noronha&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%7C%20Data%20Science%20and%20AI&descAlignY=60&descSize=18" width="100%" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Computer+Vision+%E2%80%A2+YOLO+from+scratch;RAG+%2B+LLMs+over+real+documents;Augmented+Reality+with+Unity;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
